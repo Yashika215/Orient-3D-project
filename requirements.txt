@@ -1,0 +1,8 @@
+# ORIENT 3D runtime dependencies
+# Supported Python: 3.11+
+# Install with: python -m pip install -r requirements.txt
+
+numpy>=2.2.4
+pandas>=2.2.0
+plotly>=6.0.1
+streamlit>=1.43.2
